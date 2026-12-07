@@ -8,7 +8,8 @@ Eigene Lovelace-Karte, die den Energiefluss des Hauses zeigt: PV-Anlage (Growatt
 
 1. Home Assistant → Profil → **Erweiterter Modus** einschalten.
 2. Einstellungen → Dashboards → ⋮ → **Ressourcen** → **Ressource hinzufügen**
-   - URL: `https://cdn.jsdelivr.net/gh/XIBIX1980/energiefluss-card@v26.12.1/energiefluss-card.js`
+   - URL: `https://cdn.jsdelivr.net/gh/XIBIX1980/energiefluss-card@968b2b644038937fb9c97a5258f5b289bfcc1577/energiefluss-card.js`
+     (Stand V26.12.1 – die lange Zeichenfolge ist die feste Version dieses Standes)
    - Typ: **JavaScript-Modul**
 3. Neues Dashboard anlegen und den Inhalt von [`dashboard.yaml`](dashboard.yaml) im Raw-Konfigurationseditor einfügen.
 4. Seite mit Strg+F5 neu laden.
@@ -27,6 +28,6 @@ Eigene Lovelace-Karte, die den Energiefluss des Hauses zeigt: PV-Anlage (Growatt
 
 ## Updates
 
-Neue Version hochladen, Tag (z. B. `v26.12.2`) setzen und in der Ressource die Versionsnummer in der URL anpassen.
+Nach jeder neuen Version die Zeichenfolge hinter `@` in der Ressource durch die Kennung des neuen Stands (Commit) ersetzen.
 
 Änderungen: siehe [CHANGELOG.md](CHANGELOG.md).
