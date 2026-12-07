@@ -1,0 +1,18 @@
+title: Energie Haus
+views:
+  - title: Energiefluss
+    path: energiefluss
+    icon: mdi:solar-power-variant
+    type: sections
+    max_columns: 1
+    sections:
+      - type: grid
+        cards:
+          - type: custom:energiefluss-card
+            titel: Energiefluss
+            co2_faktor: 0.37
+            pv_peak: 5000
+            last_max: 6000
+            entwickler: ""
+            grid_options:
+              columns: full
